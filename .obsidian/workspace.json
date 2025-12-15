@@ -11,14 +11,13 @@
             "id": "ca3d9575a7ce1657",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "Websites/Troubleshooting.md",
-                "mode": "source",
-                "source": false
+                "file": "ReadMe.base",
+                "viewName": "Table"
               },
-              "icon": "lucide-file",
-              "title": "Troubleshooting"
+              "icon": "lucide-table",
+              "title": "ReadMe"
             }
           }
         ]
@@ -94,7 +93,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Websites/Troubleshooting.md",
+                "file": "ReadMe.base",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +103,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Troubleshooting"
+              "title": "Backlinks for ReadMe"
             }
           },
           {
@@ -156,13 +155,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Websites/Troubleshooting.md",
+                "file": "ReadMe.base",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Troubleshooting"
+              "title": "Outline of ReadMe"
             }
           }
         ],
@@ -185,6 +184,21 @@
   },
   "active": "35dac1aacb260fc7",
   "lastOpenFiles": [
+    "AI/agent-prompts/primary-agent-prompt.md",
+    "AI/agent-prompts",
+    "AI/Agent Prompts.md",
+    "ReadMe.base",
+    "AI/agent-prompts/Developer Prompts.base",
+    "AI/agent-prompts/Developer Prompts/security-audit.md",
+    "AI/agent-prompts/Developer Prompts/README.md",
+    "AI/agent-prompts/Developer Prompts/progress-review.md",
+    "AI/agent-prompts/Developer Prompts/performance-analysis.md",
+    "AI/agent-prompts/Developer Prompts/documentation-review.md",
+    "AI/agent-prompts/Developer Prompts/code-review-readonly.md",
+    "AI/agent-prompts/Developer Prompts/astro-concept-review.md",
+    "AI/agent-prompts/Developer Prompts/accessibility-audit.md",
+    "AI/agent-prompts/Developer Prompts",
+    "Remarkable",
     "Home.md",
     "Websites/Troubleshooting.md",
     "Websites/Auto Deploy Guide.md",
@@ -195,7 +209,6 @@
     "Websites/Creating Websites.md",
     "Websites",
     "2025-12-15.md",
-    "Untitled.base",
     "Server Setup/SSH Access.md",
     "Server Setup/Server Setup.md",
     "Server Setup/Security Hardening.md",
@@ -203,24 +216,10 @@
     "Network Configuration/172.x Local Network.md",
     "172. Network.md",
     "Network Configuration/OPNSense Management.md",
-    "Network Configuration/10.x VM Network.md",
-    "Network Configuration/IoT Segmentation.md",
-    "Network Configuration/Scripts.md",
-    "Network Configuration/Backlog.md",
-    "Network Configuration/Subnet Isolation.md",
-    "Network Configuration/Architecture Overview.md",
-    "Server Setup/NGINX Setup.md",
-    "Server Setup/Auto Deploy Systems.md",
-    "Server Setup/Python Setup.md",
-    "Server Setup/Backlog.md",
     "Network Configuration/Untitled",
     "Server Setup",
     "Network Configuration",
     "Untitled.canvas",
-    "Templates",
-    "Server",
-    "AI/agent-prompts",
-    "AI",
-    "index (2)"
+    "Templates"
   ]
 }
