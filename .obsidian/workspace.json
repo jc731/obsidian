@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "1fe254aeb90f9bd3",
+    "type": "split",
+    "children": [
+      {
+        "id": "0793c381d3f5b8d3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ca3d9575a7ce1657",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Websites/Troubleshooting.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Troubleshooting"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "50cf5debf0c8111c",
+    "type": "split",
+    "children": [
+      {
+        "id": "143d6fa4f479a067",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "35dac1aacb260fc7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d04acf97704035e1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "\"172.x Network (Home/Internal)\"",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "316cf4fae86a08f3",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "09e2810ec21b81af",
+    "type": "split",
+    "children": [
+      {
+        "id": "dca2716c7f6d02ad",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "957efb53ba34e70b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Websites/Troubleshooting.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Troubleshooting"
+            }
+          },
+          {
+            "id": "191a9ad09a8dacc9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Server Setup/Security Hardening.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Security Hardening"
+            }
+          },
+          {
+            "id": "61f09843793b0ed5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "38fbca1454339d5e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "1250542da8511fd7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Websites/Troubleshooting.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Troubleshooting"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "35dac1aacb260fc7",
+  "lastOpenFiles": [
+    "Home.md",
+    "Websites/Troubleshooting.md",
+    "Websites/Auto Deploy Guide.md",
+    "Websites/NGINX Examples.md",
+    "Websites/Cloudflare Routes.md",
+    "Websites/Deployment Checklist.md",
+    "Server Setup/Ubuntu Setup.md",
+    "Websites/Creating Websites.md",
+    "Websites",
+    "2025-12-15.md",
+    "Untitled.base",
+    "Server Setup/SSH Access.md",
+    "Server Setup/Server Setup.md",
+    "Server Setup/Security Hardening.md",
+    "Network Configuration/Network Configuration.md",
+    "Network Configuration/172.x Local Network.md",
+    "172. Network.md",
+    "Network Configuration/OPNSense Management.md",
+    "Network Configuration/10.x VM Network.md",
+    "Network Configuration/IoT Segmentation.md",
+    "Network Configuration/Scripts.md",
+    "Network Configuration/Backlog.md",
+    "Network Configuration/Subnet Isolation.md",
+    "Network Configuration/Architecture Overview.md",
+    "Server Setup/NGINX Setup.md",
+    "Server Setup/Auto Deploy Systems.md",
+    "Server Setup/Python Setup.md",
+    "Server Setup/Backlog.md",
+    "Network Configuration/Untitled",
+    "Server Setup",
+    "Network Configuration",
+    "Untitled.canvas",
+    "Templates",
+    "Server",
+    "AI/agent-prompts",
+    "AI",
+    "index (2)"
+  ]
+}
